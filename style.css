@@ -5,20 +5,27 @@
 }
 
 body{
-    background-color: #f5f5f5;
-    font-family: Arial;
+    background-color: #e3e3e3;
+    font-family: Arial, sans-serif;
     max-width: 1200px;
-    margin: 10px;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
-header{
+ header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
     background-color: #b0adad;
-    padding: 5px;
 }
 
 .h1{
     text-align: center;
-    color: blue;
+    color: #007BFF;
     margin: 10px;
 
 }
@@ -31,17 +38,13 @@ header img{
 }
 
 nav{
+    
     display: flex;
-    justify-content: center;
-}
-
-nav ul{
-    display: flex;
+    gap: 20px;
 }
 
 nav ul li{
     list-style: none;
-    
 }
 
 nav ul li a{
@@ -49,15 +52,109 @@ nav ul li a{
     color: white;
     text-align: center;
     padding: 10px;
-    margin-left: 10px;
     font-weight: bold;
+    transition: color 0.3s ease;
 }
 
 nav ul li a:hover{
-    background-color: blue;
+    color: #007BFF;
     border-radius: 10px;
 }
 
 main{
-    
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.book{
+    flex: 7;
+}
+.book #description{
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    max-height: 200px;
+}
+.book.collapsed #description{
+    max-height: 0;
+}
+.related-books{
+    flex: 3;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px){
+    main{
+        flex-direction: column;
+    }
+    nav{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+footer{
+    background-color: #007BFF ;
+    color: #fff;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+footer a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-books{
+    margin-bottom: 20px;
+}
+
+.search-books form{
+    display: flex;
+    gap: 10px;
+}
+.search-books input{
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #007BFF;
+    border-radius: 5px;
+
+}
+.search-books button{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.search-books button:hover{
+    background-color: blue;
+}
+#search-results {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+#toggle-description {
+    margin-top: 10px;
+    padding: 5px 10px;
+    border: 1px solid #007BFF;
+    background-color: white;
+    color: #007BFF;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#toggle-description:hover {
+    background-color: #007BFF;
+    color: white;
 }

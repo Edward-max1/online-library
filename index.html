@@ -7,44 +7,65 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    
-    <header>
-      <img src="books images.jpg" alt="logo image">
-      <h1 class="h1">MMUST LIBRARY SYSTEM</h1>
-      
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="search.html">Search</a></li>
-          <li><a href="books.html">Books</a></li>
-          <li><a href="account.html">Account</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+    <div class="container">
+      <header>
+        <img src="books images.jpg" alt="logo image" />
+        <h1 class="h1">ONLINE LIBRARY SYSTEM</h1>
 
-    <main>
-      <article>
-        <h1>Title : </h1>
-        <p>Author : </p>
-        <section>Description : </section>
-      </article>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Search</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="account.html">Account</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
-      <aside>
-        <ul>
-          <li>Book 1</li>
-          <li>Book 2</li>
-          <li>Book 3</li>
-        </ul>
-      </aside>
-    </main>
+      <main>
+        <article class="book">
+          <h1 id="title">The Great Adventure</h1>
+          <p class="author">by John Doe</p>
+          <section>
+            <p id="description">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Numquam
+              consequuntur dignissimos, repellendus cupiditate placeat quo
+              eligendi assumenda minus totam commodi?
+            </p>
+            <button id="toggle-description">Show More</button>
+          </section>
+        </article>
 
-    <footer>
-      <p>&copy; 2026 Online Library. All rights reserved</p>
-      <p>Contact: <a href="mailto:mmust@ac.ke">info@onlinelibrary.com</a> | +254 700 000000</p>
+        <aside class="related-books">
+          <h2>Related Books</h2>
+          <ol id="related-books-list">
+            <li>The Mystery of the Lost Key</li>
+            <li>Secrets of the Ancient Temple</li>
+            <li>The Journey Home</li>
+          </ol>
+          <p>Total Related Books: <span id="book-counter">3</span></p>
+        </aside>
+      </main>
+
+      <section class="search-books">
+        <h2>Search Books</h2>
+        <form id="search-form">
+          <input type="text" id="search-input" placeholder="Enter book title" />
+          <button type="submit">Search</button>
+        </form>
+        <div id="search-results"></div>
+      </section>
+
+      <footer>
+        <p>&copy; 2026 Online Library. All rights reserved</p>
+        <p>
+          Contact: <a href="mailto:mmust@ac.ke">info@onlinelibrary.com</a> |
+          +254 700 000000
+        </p>
       </footer>
+    </div>
 
-    
     <script src="script.js"></script>
   </body>
 </html>
